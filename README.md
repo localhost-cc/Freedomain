@@ -1,113 +1,77 @@
 <div align="center">
 
-# 🌐 localhost.cc
+# localhost.cc
 
-**为每一个开发者、学生和创作者免费提供一个属于自己的域名。**
+**为开发者、学生和创作者免费提供属于自己的域名与 DNS 管理服务。**
+
+*A free subdomain and DNS platform for developers, students, and creators.*
 
 [![Website](https://img.shields.io/badge/website-localhost.cc-22c55e?style=flat-square)](https://localhost.cc)
-[![Free](https://img.shields.io/badge/100%25-free-22c55e?style=flat-square)](https://localhost.cc)
-[![No Signup Fee](https://img.shields.io/badge/no-credit%20card-22c55e?style=flat-square)](https://localhost.cc)
-[![Powered by Cloudflare](https://img.shields.io/badge/DNS-Cloudflare-f38020?style=flat-square)](https://cloudflare.com)
+[![Free](https://img.shields.io/badge/free%20to%20use-22c55e?style=flat-square)](https://localhost.cc)
+[![No Credit Card](https://img.shields.io/badge/no%20credit%20card-22c55e?style=flat-square)](https://localhost.cc)
 
-[官网](https://localhost.cc) · [服务条款](https://localhost.cc/tos) · [隐私政策](https://localhost.cc/privacy) · [关于](https://localhost.cc/about) · [联系](https://localhost.cc/contact)
+[官网](https://localhost.cc) · [使用文档](https://localhost.cc/docs) · [API 文档](https://localhost.cc/api-keys) · [服务条款](https://localhost.cc/tos) · [隐私政策](https://localhost.cc/privacy)
 
 </div>
 
 ---
 
-## ✨ localhost.cc 是什么
+## 平台介绍
 
-**localhost.cc** 是一个**完全免费、自助、免费续费**的子域名注册与 DNS 管理平台。
+localhost.cc 是一个自助式子域名分配与 DNS 管理平台。用户可以在 `localhost.cc` 下认领一个可用的二级名称，例如 `yourname.localhost.cc`，并通过网页控制台或 API 管理解析记录。
 
-只要一个主流邮箱，你就可以在我们已开放的根域名下，**一键认领**形如 `你的名字.localhost.cc` 的二级域名，并自助管理 DNS 解析。再也不用为一个 demo、一个个人作品、一个学生项目去注册付费域名。
+平台适合个人作品集、项目演示、开发环境、API 服务、Webhook 和各类学习项目。认领与日常使用免费，无需信用卡，也不要求企业资料。
 
-- 🆓 **100% 免费** —— 注册免费、续费免费、DNS 解析免费
-- 🚫 **零门槛** —— 无需身份证件、无需企业资料、无需付款方式
-- ⚡ **秒级生效** —— 输入名称即刻拥有，无需审核
-- 🌍 **Cloudflare 任播** —— 全球毫秒级解析
-- 🔒 **WHOIS 隐私保护** —— 一键隐藏邮箱
+> localhost.cc 采用一个根域、每个用户独立二级名称的分配方式。`api.yourname.localhost.cc` 等更深层名称通过用户自己的 DNS 记录管理，不再作为独立子域重复分配。
 
----
-
-## 🚀 五分钟上手
-
-1. 打开 [https://localhost.cc](https://localhost.cc)
-2. 用主流邮箱（QQ / Gmail / Outlook / 网易 / iCloud / Microsoft 等）注册
-3. 选择一个根域名（例如 `localhost.cc`），输入你想要的前缀
-4. 一键认领，配置 DNS 记录（A / AAAA / CNAME / TXT）
-5. 几秒后全球可解析 ✨
-
-支持 **三级 / 四级** 域名（如 `api.you.localhost.cc`、`mail.api.you.localhost.cc`）。
-
----
-
-## 🛠 平台能力
+## 主要功能
 
 | 功能 | 说明 |
-|---|---|
-| **域名认领** | 已开放多个根域名，一键拥有 `<你的前缀>.<根域>` |
-| **DNS 解析** | 自助管理 A / AAAA / CNAME / TXT 记录，秒级生效 |
-| **三级 / 四级支持** | 在已认领的子域下再开下级名称 |
-| **CDN 代理** | Cloudflare 代理选项，一键开启全球加速 |
-| **WHOIS 隐私** | 一键隐藏邮箱与个人信息 |
-| **积分体系** | 注册赠送 / 每日签到 / 邀请奖励 / 兑换码 / 举报奖励 |
-| **API 访问** | 个人 API Key，编程式管理 DNS |
-| **多语言** | 简体中文 / 繁體中文 / English（含日 / 俄 / 西按需懒加载）|
-| **GitHub 登录** | 一键 OAuth 登录 |
-| **滥用举报** | 匿名提交，管理员核实后冻结违规子域 |
+| --- | --- |
+| 免费子域 | 在 `localhost.cc` 下认领可用的二级名称 |
+| DNS 管理 | 自助管理 A、AAAA、CNAME、TXT、MX 等记录与 TTL |
+| 多级解析 | 在已认领子域下配置 `api`、`mail` 等更深层名称 |
+| REST API | 使用个人 API Key 编程式管理域名与解析 |
+| 幂等写入 | DNS API 支持 `X-Idempotency-Key`，避免重复提交 |
+| 多语言 | 简体中文、繁体中文、English、日本語、Русский、Español |
+| 账号安全 | 邮箱验证、会话管理、注销邮件确认与审计记录 |
+| 账号注销 | 可申请注销账号，设有 7 天冷却期 |
+| 滥用治理 | 提供举报入口，违规账号封禁时同步清理上游与数据库解析 |
+
+## 快速开始
+
+1. 打开 [localhost.cc](https://localhost.cc)，使用邮箱或 GitHub 登录。
+2. 在控制台输入想要的前缀并确认认领。
+3. 添加 A、AAAA、CNAME、TXT 或 MX 等解析记录。
+4. 等待 DNS 生效后，即可将项目部署到自己的域名。
+
+API 使用说明与请求示例请查看站内 [API 文档](https://localhost.cc/api-keys)。
+
+## 安全与隐私
+
+- 用户密码使用 bcrypt 单向哈希存储。
+- 全站启用 HTTPS，并按记录类型控制可写内容。
+- DNS 提供商凭据加密存储，不向前端返回明文。
+- DNS 变更具备幂等保护、失败重试与操作审计。
+- 封禁流程先清理 DNS 提供商记录，再删除平台数据库中的解析与子域。
+- 不出售用户数据，不接入广告追踪。
+
+详细规则请参阅 [隐私政策](https://localhost.cc/privacy) 与 [服务条款](https://localhost.cc/tos)。
+
+## 滥用举报与安全披露
+
+- 滥用举报：[localhost.cc/abuse](https://localhost.cc/abuse)
+- 联系邮箱：[Hi@hello.ws](mailto:Hi@hello.ws)
+- 安全披露：请发送邮件至 `Hi@hello.ws`，并在标题中加入 `[SECURITY]`。
+
+## Public Suffix List
+
+localhost.cc 已向 [Public Suffix List](https://github.com/publicsuffix/list/pull/3689) 提交 PRIVATE 段申请，用于让浏览器和客户端按真实的用户管理边界处理 Cookie、来源与证书。当前申请仍在审核中。
+
+## 关于本仓库
+
+本仓库是 localhost.cc 的官方介绍页，不公开平台源码。产品文档、API 文档与帮助中心均在 [localhost.cc](https://localhost.cc) 站内维护。
 
 ---
 
-## 💡 为什么做这个
-
-- 注册付费域名要钱、要实名、要付款方式 —— 这把大量学生、开发者、创作者挡在了网络身份的门外；
-- 工程师应该有"做完 demo 一分钟就能展示给世界看"的体验，而不是为域名熬一个晚上；
-- 小项目 / 个人作品 / 学生作业 / 独立博客 应该有一个稳定、永久免费的家。
-
----
-
-## 🛡 安全与隐私
-
-- 密码 **bcrypt** 单向哈希存储
-- 全程 **TLS 1.2+** 加密 + Cloudflare 边缘安全
-- **不收集**身份证件 / 手机号 / 地理位置 / 第三方账号密码
-- **不出售** / **不交换**用户数据，不接入广告
-- 内置 **WAF 路径黑名单**，扫描器流量 444 直拒
-- DNS 操作走原子事务 + 上游 API 写入 + 失败补偿
-
-详见 [隐私政策](https://localhost.cc/privacy)。
-
----
-
-## 🤝 联系与支持
-
-- 📮 邮件：**Hi@Hello.ws**（合作 / 友链 / 赞助 / 媒体）
-- 🛡️ 滥用举报：[localhost.cc/report](https://localhost.cc/report)（匿名可提交）
-- 🐛 反馈建议：[localhost.cc/contact](https://localhost.cc/contact)
-- 🔐 安全披露：邮件标题加 `[SECURITY]` 前缀，24h 内确认
-
----
-
-## 💖 致谢
-
-- [**Cloudflare**](https://cloudflare.com) —— 提供全球任播 DNS / CDN / WAF
-- [**hello.ws**](https://hello.ws) —— 同团队维护的 SEO 工具站
-- [**厚浪域名**](https://github.com/houlangs/Newlangs4) —— UI参考
-- 所有在 GitHub 给我们点过 ⭐ 的朋友
-
----
-
-## 📦 关于本仓库
-
-**本仓库不开源平台源码**，仅作为 localhost.cc 的官方介绍页（README）。
-平台运营中心在 [localhost.cc](https://localhost.cc)，所有用户文档、API 文档、知识库均在站内 [/knowledgebase](https://localhost.cc/knowledgebase) 维护。
-
----
-
-<div align="center">
-
-**让每个人都拥有属于自己的网络身份。**
-
-[官网](https://localhost.cc) · [立即注册](https://localhost.cc) · [文档](https://localhost.cc/knowledgebase)
-
-</div>
+**让每个项目都有一个容易记住、可以自由配置的网络地址。**
