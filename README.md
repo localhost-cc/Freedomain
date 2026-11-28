@@ -28,7 +28,7 @@ localhost.cc 是一个自助式子域名分配与 DNS 管理平台。用户可�
 
 本服务运行于野草云服务器。首页不再展示赞助商，也不将服务器或 DNS 基础设施提供商表述为赞助方。
 
-localhost.cc 独立运营，仅将 Cloudflare 作为 DNS 解析基础设施提供商。localhost.cc 与 Cloudflare 不存在赞助、隶属、合作、背书、授权或其他关系；Cloudflare 不为本平台提供赞助，也不是本项目的合作方。
+localhost.cc 独立运营，仅将第三方 DNS 基础设施用于域名解析。localhost.cc 与基础设施供应商不存在赞助、隶属、合作、背书、授权或其他关系。
 
 ## 用户与使用规模
 
