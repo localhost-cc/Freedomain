@@ -24,6 +24,10 @@ localhost.cc 是一个自助式子域名分配与 DNS 管理平台。用户可�
 
 > localhost.cc 采用一个根域、每个用户独立二级名称的分配方式。`api.yourname.localhost.cc` 等更深层名称通过用户自己的 DNS 记录管理，不再作为独立子域重复分配。
 
+## 基础设施与关系说明
+
+localhost.cc 独立运营，仅将 Cloudflare 作为 DNS 解析基础设施提供商。localhost.cc 与 Cloudflare 不存在赞助、隶属、合作、背书、授权或其他关系；Cloudflare 不为本平台提供赞助，也不是本项目的合作方。
+
 ## 主要功能
 
 | 功能 | 说明 |
